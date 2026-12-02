@@ -79,6 +79,7 @@ section h2 { font-size: 26px; letter-spacing: -0.01em; margin: 0 0 20px; }
   border-radius: var(--radius);
   background: var(--surface);
 }
+.card + .card { margin-top: 16px; }
 .card img { width: 88px; height: 88px; border-radius: 22px; flex: none; }
 .card h3 { margin: 0 0 4px; font-size: 20px; }
 .card p { margin: 0 0 8px; color: var(--muted); }
