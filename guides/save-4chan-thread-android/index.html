@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to save a 4chan thread on Android with all images and videos</title>
+  <meta name="description" content="Chrome's Download keeps a 4chan thread's text and thumbnails. To keep the full-size images and the videos too, save it with Offline Reader for 4chan.">
+  <link rel="canonical" href="https://sevask.github.io/guides/save-4chan-thread-android/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MapleBase Technologies">
+  <meta property="og:title" content="How to save a 4chan thread on Android with all images and videos">
+  <meta property="og:description" content="Chrome's Download keeps a 4chan thread's text and thumbnails. To keep the full-size images and the videos too, save it with Offline Reader for 4chan.">
+  <meta property="og:url" content="https://sevask.github.io/guides/save-4chan-thread-android/">
+  <meta property="og:image" content="https://sevask.github.io/offline-reader-4chan/screenshots/thread.png">
+  <link rel="icon" href="../../offline-reader-4chan/icon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to save a 4chan thread on Android with all images and videos",
+    "description": "Download one 4chan thread to an Android phone with Offline Reader for 4chan, with its full-size images and videos.",
+    "image": "https://sevask.github.io/offline-reader-4chan/screenshots/thread.png",
+    "tool": [{"@type": "HowToTool", "name": "Offline Reader for 4chan (Android app)"}],
+    "step": [
+      {"@type": "HowToStep", "name": "Install the app", "text": "Install Offline Reader for 4chan from Google Play.", "url": "https://play.google.com/store/apps/details?id=app.fourchanoffline"},
+      {"@type": "HowToStep", "name": "Open the thread on Wi-Fi", "text": "While you are on Wi-Fi, open the board and then the thread you want to keep."},
+      {"@type": "HowToStep", "name": "Choose Download thread", "text": "Open the menu at the top right and choose Download thread."},
+      {"@type": "HowToStep", "name": "Let it finish", "text": "You can leave the app. The download carries on, and a notification says when the thread is downloaded."},
+      {"@type": "HowToStep", "name": "Open it with no connection", "text": "Open the thread later with no connection. The images open full size and the videos play."}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../../">Maple<span>Base</span> Technologies</a>
+      <nav class="site">
+        <a href="../../#apps">Apps</a>
+        <a href="../">Guides</a>
+        <a href="../../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="policy">
+<h1>How to save a 4chan thread on Android with all images and videos</h1>
+<p>4chan removes old threads as new ones push them off the board, so a thread you want to keep has to be saved while it is still there. On Android there are two ways to do it. The browser's saved page keeps the text and the thumbnails, and an app keeps the full-size images and the videos as well.</p>
+<p><a class="badge" href="https://play.google.com/store/apps/details?id=app.fourchanoffline">Offline Reader for 4chan on Google Play</a></p>
+
+<h2>In the browser</h2>
+<p>Open the thread in Chrome and tap Download in the three-dot menu. The saved copy is under Downloads in the same menu, and it opens with no connection.</p>
+<p>You get the posts and the thumbnails as the page showed them. Full-size images and WebMs load only when you tap a thumbnail, so they aren't in the saved page. For a thread that is mostly text, that is enough.</p>
+
+<h2>With Offline Reader for 4chan</h2>
+<p><a href="../../offline-reader-4chan/">Offline Reader for 4chan</a> is an Android app that saves a thread with every post in it. The full-size images, GIFs, WebM and MP4 files are saved too. The developer made it because his signal kept dropping on the subway and on flights.</p>
+<ol>
+  <li>Install <a href="https://play.google.com/store/apps/details?id=app.fourchanoffline">Offline Reader for 4chan</a> from Google Play.</li>
+  <li>While you're on Wi-Fi, open the board and then the thread you want to keep.</li>
+  <li>Open the menu at the top right and choose Download thread.</li>
+  <li>You can leave the app. The download carries on, and a notification says when the thread is downloaded.</li>
+  <li>Open the thread later with no connection. The images open full size and the videos play.</li>
+</ol>
+<div class="shots">
+  <img src="../../offline-reader-4chan/screenshots/thread.png" alt="A saved thread with its videos in Offline Reader for 4chan">
+  <img src="../../offline-reader-4chan/screenshots/board.png" alt="A downloaded board, with each saved thread marked Downloaded">
+</div>
+<p>Before a big thread, look in Settings under Offline downloads. Save full images and Save videos are on unless you switched them off. The same screen has a size limit for one download, which starts at 1 GB and goes up to 5 GB or no limit. A thread bigger than the limit is refused with a message that says so, so raise it for a thread with a lot of video.</p>
+<p>If some files don't arrive, the app tells you how many, and downloading the thread again retries them. The copy stays on the phone. If 4chan has removed the thread by the time you open it, the saved copy still opens.</p>
+<p>To save many threads at once, open the board and tap the download arrow at the top, then choose the first 10, 25, 50 or 100 threads, or all of them. That is covered in <a href="../read-4chan-offline-android/">how to read 4chan offline on Android</a>. Boards take a lot of space: ten threads of /an/ came to 672 MB when the app's Play listing screenshots were taken.</p>
+
+<h2>What it can't do</h2>
+<p>Only 4chan boards can be downloaded. A saved thread is a copy from the moment of the download, so later replies aren't in it until you download it again with a connection. An image that was already deleted from 4chan before you saved the thread can't be fetched. You can't post while you're offline, and the app is Android only.</p>
+
+<h2>Other ways</h2>
+<p>Kuroba Experimental, an open-source 4chan client, has a thread downloader that can export a thread as an HTML page with its media. It isn't on Google Play, so you install it from its GitHub releases yourself.</p>
+<p>On a computer there are command-line tools that pull every file out of a thread. <a href="https://github.com/mikf/gallery-dl">gallery-dl</a> is one that supports 4chan. By default it leaves you with a folder of images and videos, without the posts around them.</p>
+<p>On the phone, from the Play Store: <a href="https://play.google.com/store/apps/details?id=app.fourchanoffline">Offline Reader for 4chan on Google Play</a>.</p>
+<p>Related: <a href="../read-4chan-offline-android/">how to read 4chan offline on Android</a> and <a href="../apps-that-work-without-wifi-android/">Android apps that work without Wi-Fi on a flight</a>.</p>
+<p class="note">Offline Reader for 4chan is not made by 4chan and has no connection to it.</p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 MapleBase Technologies Inc.</span>
+      <a href="../">All guides</a>
+    </div>
+  </footer>
+</body>
+</html>

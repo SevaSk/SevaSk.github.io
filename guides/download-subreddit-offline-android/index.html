@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to download a subreddit for offline reading on Android</title>
+  <meta name="description" content="The well-known subreddit downloaders are command-line tools for a computer. On Android, Offline Reader for Reddit saves 25 to 1,000 posts with comments.">
+  <link rel="canonical" href="https://sevask.github.io/guides/download-subreddit-offline-android/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MapleBase Technologies">
+  <meta property="og:title" content="How to download a subreddit for offline reading on Android">
+  <meta property="og:description" content="The well-known subreddit downloaders are command-line tools for a computer. On Android, Offline Reader for Reddit saves 25 to 1,000 posts with comments.">
+  <meta property="og:url" content="https://sevask.github.io/guides/download-subreddit-offline-android/">
+  <meta property="og:image" content="https://sevask.github.io/offline-reader/screenshots/download.png">
+  <link rel="icon" href="../../offline-reader/icon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to download a subreddit for offline reading on Android",
+    "description": "Save a subreddit's posts and comments to an Android phone with Offline Reader for Reddit, then read them with no connection.",
+    "image": "https://sevask.github.io/offline-reader/screenshots/download.png",
+    "tool": [{"@type": "HowToTool", "name": "Offline Reader for Reddit (Android app)"}],
+    "step": [
+      {"@type": "HowToStep", "name": "Install the app", "text": "Install Offline Reader for Reddit from Google Play.", "url": "https://play.google.com/store/apps/details?id=app.redditoffline"},
+      {"@type": "HowToStep", "name": "Open the subreddit on Wi-Fi", "text": "While you are on Wi-Fi, open the subreddit and the tab you want, such as Hot or Top."},
+      {"@type": "HowToStep", "name": "Tap Download posts", "text": "Tap Download posts, or pull down on the list."},
+      {"@type": "HowToStep", "name": "Choose how many posts", "text": "Choose 25, 50, 100, 200, 500 or 1,000 posts and tap Download."},
+      {"@type": "HowToStep", "name": "Let it finish", "text": "Let the download finish. You can leave the app while it runs, and a notification shows how far along it is."},
+      {"@type": "HowToStep", "name": "Read with no connection", "text": "Turn on airplane mode and open the app. The subreddit opens from your phone, and so does each post's comment thread."}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../../">Maple<span>Base</span> Technologies</a>
+      <nav class="site">
+        <a href="../../#apps">Apps</a>
+        <a href="../">Guides</a>
+        <a href="../../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="policy">
+<h1>How to download a subreddit for offline reading on Android</h1>
+<p>The well-known tools for downloading a subreddit run on a computer. Bulk Downloader for Reddit, for one, is a Python program you run from a command line, and what it leaves you with is a folder of files. On an Android phone the option is Offline Reader for Reddit, an app that saves a subreddit's posts with their comments so you can read them with no connection.</p>
+<p><a class="badge" href="https://play.google.com/store/apps/details?id=app.redditoffline">Offline Reader for Reddit on Google Play</a></p>
+
+<h2>On the phone, with Offline Reader for Reddit</h2>
+<p><a href="../../offline-reader/">Offline Reader for Reddit</a> downloads a subreddit's posts along with their comments, images, GIFs, galleries and videos. The developer wrote it because his signal kept dropping on the subway and on flights.</p>
+<ol>
+  <li>Install <a href="https://play.google.com/store/apps/details?id=app.redditoffline">Offline Reader for Reddit</a> from Google Play.</li>
+  <li>While you're on Wi-Fi, open the subreddit and the tab you want, such as Hot or Top.</li>
+  <li>Tap Download posts, or pull down on the list.</li>
+  <li>Choose how many posts: 25, 50, 100, 200, 500 or 1,000. Tap Download.</li>
+  <li>Let it finish. You can leave the app while it runs, and a notification shows how far along it is.</li>
+  <li>Turn on airplane mode and open the app. The subreddit opens from your phone, and so does each post's comment thread.</li>
+</ol>
+<div class="shots">
+  <img src="../../offline-reader/screenshots/download.png" alt="The Download posts dialog in Offline Reader for Reddit">
+  <img src="../../offline-reader/screenshots/feed.png" alt="A downloaded subreddit">
+</div>
+<p>A download covers the tab you had open, so Hot and Top are saved separately. Downloading the same one again replaces the copy, and the old copy stays readable until the first new posts are ready. If the new download fails, you keep what you had.</p>
+<p>When a post links to a news story, the app keeps a readable copy of the article. The Manage downloads screen shows how much space each subreddit takes and lets you clear it. The dialog in the first screenshot shows the size of one download: 200 posts from r/aww came to 204 MB.</p>
+
+<h2>What it can't do</h2>
+<p>There is no login, so you can read but you can't vote or comment, and the app doesn't know which subreddits your account follows. You open each one yourself.</p>
+<p>The largest download is 1,000 posts, which on a busy subreddit is a small part of its history. If you want every post back to the start, use the computer tools below. It is Android only.</p>
+
+<h2>On a computer, with command-line tools</h2>
+<p><a href="https://github.com/aliparlakci/bulk-downloader-for-reddit">Bulk Downloader for Reddit</a> needs Python 3.9 or newer and is installed with pip. Its download mode saves the media linked in posts, and its archive mode saves the posts and comments as data files such as JSON. Its README says one run gets roughly 1,000 posts from a subreddit.</p>
+<p>For older posts there is <a href="https://github.com/ArthurHeitmann/arctic_shift">Arctic Shift</a>, a project that publishes Reddit data dumps. It has a web download tool that its README recommends for smaller subreddits and for single users.</p>
+<p>Both suit someone who wants an archive on a hard drive. What you get is media files and raw data, with no app to scroll through the posts and comments.</p>
+
+<h2>One thread only</h2>
+<p>Chrome on Android can save a single post. Open it on reddit.com and tap Download in the three-dot menu. The saved page is under Downloads in the same menu. Comments that were collapsed when you saved it are missing, and the post's video usually won't play.</p>
+<p>For a whole subreddit on the phone, the app is here: <a href="https://play.google.com/store/apps/details?id=app.redditoffline">Offline Reader for Reddit on Google Play</a>.</p>
+<p>Related: <a href="../read-reddit-offline-android/">how to read Reddit offline on Android</a> and <a href="../reddit-on-a-plane/">using Reddit on a plane</a>.</p>
+<p class="note">Offline Reader for Reddit is an independent app and is not affiliated with or endorsed by Reddit, Inc.</p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 MapleBase Technologies Inc.</span>
+      <a href="../">All guides</a>
+    </div>
+  </footer>
+</body>
+</html>
