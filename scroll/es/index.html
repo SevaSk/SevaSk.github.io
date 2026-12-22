@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<base href="/scroll/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Qué tan alta es tu torre de TikToks?</title>
+<meta name="description" content="Apila cada TikTok que has visto y mira hasta dónde llega: pasa la Torre Eiffel, pasa el Everest o llega al espacio. Con tu cálculo o con tus datos reales de TikTok, en tu navegador.">
+<link rel="canonical" href="https://sevask.github.io/scroll/es/">
+<link rel="alternate" hreflang="en" href="https://sevask.github.io/scroll/">
+<link rel="alternate" hreflang="pt" href="https://sevask.github.io/scroll/pt/">
+<link rel="alternate" hreflang="id" href="https://sevask.github.io/scroll/id/">
+<link rel="alternate" hreflang="es" href="https://sevask.github.io/scroll/es/">
+<link rel="alternate" hreflang="x-default" href="https://sevask.github.io/scroll/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Qué tan alta es tu torre de TikToks?">
+<meta property="og:description" content="Apila cada TikTok que has visto. ¿Entraste en la cuarentena? Puede que estés en el espacio.">
+<meta property="og:image" content="https://sevask.github.io/scroll/og.jpg">
+<meta property="og:url" content="https://sevask.github.io/scroll/es/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../watch-offline/icon.png">
+<link rel="stylesheet" href="scroll.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="veil"></div>
+<main id="ask">
+  <h1>¿Qué tan alta es<br><b>tu torre de TikToks?</b></h1>
+  <p class="sub" id="dare">Cada TikTok que has visto, apilado.</p>
+  <form id="f">
+    <label for="d"><span>TikToks al día</span><output id="dv">90</output></label>
+    <input id="d" type="range" min="0" max="100" value="40">
+    <p class="hint" id="dh"></p>
+    <label for="s"><span>En TikTok desde</span><select id="s"></select></label>
+    <button id="go" type="submit">Apilar</button>
+  </form>
+  <details>
+    <summary>Usar mi número real</summary>
+    <p>En TikTok: Ajustes y privacidad, Cuenta, Descargar tus datos. Elige JSON, espera a que esté listo y abre el archivo aquí. Se lee en este dispositivo y nunca se sube.</p>
+    <label class="file">Abrir mis datos de TikTok<input id="file" type="file" accept=".json,.zip,.txt"></label>
+    <p id="ferr" role="alert"></p>
+  </details>
+</main>
+<div id="hud" aria-live="polite"><strong id="big"></strong><em id="small"></em></div>
+<section id="res" hidden>
+  <p class="you">Tu torre mide</p>
+  <h2 id="ht"></h2>
+  <p id="line"></p>
+  <p id="line2"></p>
+  <div class="row"><button id="share">Compartir mi torre</button><button id="again" class="ghost">Otra vez</button></div>
+  <a id="app" href="https://play.google.com/store/apps/details?id=app.tiktokoffline&amp;hl=es_419&amp;referrer=utm_source%3Dscrollpage_es%26utm_medium%3Dweb"><img src="../watch-offline/icon.png" alt=""><span><b>Guarda 1000 para cuando no haya Wi-Fi</b>Player Offline para TikTok, en Google Play (Android)</span></a>
+  <p class="fine" id="fine"></p>
+</section>
+<p id="load">Armando el mundo…</p>
+<noscript><p style="color:#fff;padding:2rem">Esta página es en 3D y necesita JavaScript.</p></noscript>
+<script src="three.min.js"></script>
+<script src="lang.js"></script>
+<script src="glsl.js"></script>
+<script src="world.js"></script>
+<script src="scene.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<base href="/scroll/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Setinggi apa tumpukan TikTok kamu?</title>
+<meta name="description" content="Tumpuk semua TikTok yang pernah kamu tonton dan lihat setinggi apa: lewat Menara Eiffel, lewat Everest, atau sampai luar angkasa. Pakai perkiraan kamu atau data TikTok asli, langsung di browser.">
+<link rel="canonical" href="https://sevask.github.io/scroll/id/">
+<link rel="alternate" hreflang="en" href="https://sevask.github.io/scroll/">
+<link rel="alternate" hreflang="pt" href="https://sevask.github.io/scroll/pt/">
+<link rel="alternate" hreflang="id" href="https://sevask.github.io/scroll/id/">
+<link rel="alternate" hreflang="es" href="https://sevask.github.io/scroll/es/">
+<link rel="alternate" hreflang="x-default" href="https://sevask.github.io/scroll/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Setinggi apa tumpukan TikTok kamu?">
+<meta property="og:description" content="Tumpuk semua TikTok yang pernah kamu tonton. Main sejak lockdown? Bisa jadi kamu sudah di luar angkasa.">
+<meta property="og:image" content="https://sevask.github.io/scroll/og.jpg">
+<meta property="og:url" content="https://sevask.github.io/scroll/id/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../watch-offline/icon.png">
+<link rel="stylesheet" href="scroll.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="veil"></div>
+<main id="ask">
+  <h1>Tumpukan TikTok<br><b>kamu setinggi apa?</b></h1>
+  <p class="sub" id="dare">Semua TikTok yang pernah kamu tonton, ditumpuk.</p>
+  <form id="f">
+    <label for="d"><span>TikTok per hari</span><output id="dv">90</output></label>
+    <input id="d" type="range" min="0" max="100" value="40">
+    <p class="hint" id="dh"></p>
+    <label for="s"><span>Main TikTok sejak</span><select id="s"></select></label>
+    <button id="go" type="submit">Tumpuk</button>
+  </form>
+  <details>
+    <summary>Pakai angka asli aku</summary>
+    <p>Di TikTok: Pengaturan dan privasi, Akun, Unduh data Anda. Pilih JSON, tunggu sampai siap, lalu buka filenya di sini. File dibaca di perangkat ini dan nggak pernah diunggah.</p>
+    <label class="file">Buka data TikTok aku<input id="file" type="file" accept=".json,.zip,.txt"></label>
+    <p id="ferr" role="alert"></p>
+  </details>
+</main>
+<div id="hud" aria-live="polite"><strong id="big"></strong><em id="small"></em></div>
+<section id="res" hidden>
+  <p class="you">Tumpukan kamu</p>
+  <h2 id="ht"></h2>
+  <p id="line"></p>
+  <p id="line2"></p>
+  <div class="row"><button id="share">Bagikan menara aku</button><button id="again" class="ghost">Coba lagi</button></div>
+  <a id="app" href="https://play.google.com/store/apps/details?id=app.tiktokoffline&amp;hl=id&amp;referrer=utm_source%3Dscrollpage_id%26utm_medium%3Dweb"><img src="../watch-offline/icon.png" alt=""><span><b>Simpan 1.000 buat pas nggak ada Wi-Fi</b>Pemutar Offline untuk TikTok, di Google Play (Android)</span></a>
+  <p class="fine" id="fine"></p>
+</section>
+<p id="load">Lagi bikin dunianya…</p>
+<noscript><p style="color:#fff;padding:2rem">Halaman ini 3D dan butuh JavaScript.</p></noscript>
+<script src="three.min.js"></script>
+<script src="lang.js"></script>
+<script src="glsl.js"></script>
+<script src="world.js"></script>
+<script src="scene.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

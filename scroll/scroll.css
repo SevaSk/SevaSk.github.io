@@ -46,4 +46,6 @@ h2{margin:0;font-weight:900;font-size:clamp(56px,18vw,112px);line-height:1;lette
 #app b{display:block;color:var(--ink);font-size:16px;font-weight:900}#app img{width:52px;height:52px;border-radius:13px;flex:none}
 .fine{margin:10px 0 0;font-size:12.5px;color:#d5d2e2;max-width:36em;text-shadow:0 1px 8px rgba(6,6,20,.9)}.fine a{color:inherit}
 #load{position:fixed;left:0;right:0;bottom:5vh;text-align:center;margin:0;pointer-events:none}
-@media (max-height:640px){h1{font-size:34px}.sub{margin:6px 0 10px}.hint{margin-bottom:8px}}
+html:not([lang=en]) h1{font-size:clamp(28px,9.1vw,42px)}
+.row button{white-space:nowrap;padding:0 16px;font-size:clamp(15px,4.5vw,19px)}
+@media (max-height:640px){h1,html:not([lang=en]) h1{font-size:30px}.sub{margin:6px 0 10px}.hint{margin-bottom:8px}}
