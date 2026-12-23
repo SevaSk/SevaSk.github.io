@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How far do your saved TikToks get you? Try your flight</title>
+<meta name="description" content="Pick a flight and watch a plane fly it over a real map of the Earth. See where 50, 200 or 1,000 saved TikToks run out, and how many hours are left.">
+<link rel="canonical" href="https://sevask.github.io/flight/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How far do your saved TikToks get you?">
+<meta property="og:description" content="Pick your flight and see where your videos run out. 200 of them don't get you out of Ontario.">
+<meta property="og:image" content="https://sevask.github.io/flight/og.jpg">
+<meta property="og:url" content="https://sevask.github.io/flight/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../watch-offline/icon.png">
+<link rel="stylesheet" href="../scroll/scroll.css">
+<style>
+html,body{background:#060614}
+#veil{background:linear-gradient(rgba(6,6,22,.62),rgba(6,6,22,.05) 45%,rgba(6,6,22,.6))}
+main{justify-content:space-between}
+main h1{margin-top:3vh;font-size:clamp(25px,8.1vw,54px)}
+.sub{margin:8px 0 auto}
+.legs{display:grid;grid-template-columns:1fr 44px 1fr;gap:6px;align-items:end;text-align:left}
+.legs label{display:block;font-size:14px;color:#cfcbe0}
+.legs select{display:block;width:100%;margin-top:4px;padding:10px 8px;font-size:16px;text-overflow:ellipsis}
+#swap{min-height:44px;padding:0;border-radius:12px;font-size:20px}
+.n{display:flex;gap:6px;margin:6px 0 0}
+.n button{flex:1;min-height:44px;padding:0;font-size:16px;border-radius:12px;background:rgba(255,255,255,.14);color:#fff}
+.n button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.q{margin:14px 0 0;font-size:14px;color:#cfcbe0;text-align:left}
+#go{margin-top:0}
+#go:disabled{opacity:.45}
+.hint{margin:10px 0 12px;min-height:2.8em}
+#pill,#pin{position:fixed;left:0;top:0;pointer-events:none;font-weight:900;border-radius:99px;white-space:nowrap;will-change:transform}
+#pill{background:#fff;color:var(--ink);font-size:clamp(17px,4.6vw,24px);padding:.28em .8em}
+#pill.out{background:#ff4b4b;color:#fff;animation:pop .45s cubic-bezier(.2,2.2,.4,1)}
+@keyframes pop{from{font-size:34px}}
+#pin{background:#ff4b4b;color:#fff;font-size:14px;padding:.25em .8em}
+#pin::after{content:"";position:absolute;left:50%;top:calc(100% + 3px);width:12px;height:12px;margin-left:-6px;border-radius:9px;background:#ff4b4b;border:3px solid #fff;box-sizing:border-box}
+[hidden]{display:none!important}
+#hud strong{font-size:clamp(44px,13vw,84px)}
+h2{font-size:clamp(52px,16vw,104px)}
+@media (min-width:900px) and (min-aspect-ratio:1/1){main,#res{align-items:flex-start;padding-left:7vw;text-align:left}.legs label,.q{text-align:left}#res>*{max-width:430px}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="veil"></div>
+<main id="ask">
+  <h1>How far do your<br><b>saved TikToks get you?</b></h1>
+  <p class="sub" id="dare">Pick your flight. See where they run out.</p>
+  <form id="f">
+    <div class="legs">
+      <label>From<select id="from"></select></label>
+      <button type="button" id="swap" class="ghost" aria-label="Swap the two cities">⇄</button>
+      <label>To<select id="to"></select></label>
+    </div>
+    <p class="q" id="nq">Videos saved on your phone</p>
+    <div class="n" id="n" role="group" aria-labelledby="nq"><button type="button" data-n="50">50</button><button type="button" data-n="100">100</button><button type="button" data-n="200">200</button><button type="button" data-n="500">500</button><button type="button" data-n="1000">1,000</button></div>
+    <p class="hint" id="hint"></p>
+    <button id="go" type="submit">Take off</button>
+  </form>
+</main>
+<div id="hud" aria-live="polite"><strong id="big"></strong><em id="small"></em></div>
+<div id="pin" hidden>ran out here</div>
+<div id="pill" hidden></div>
+<section id="res" hidden>
+  <p class="you" id="you"></p>
+  <h2 id="ht"></h2>
+  <p id="line"></p>
+  <p id="line2"></p>
+  <div class="row"><button id="share">Share my flight</button><button id="again" class="ghost">Another flight</button></div>
+  <a id="app" href="https://play.google.com/store/apps/details?id=app.tiktokoffline&amp;referrer=utm_source%3Dflightpage%26utm_medium%3Dweb"><img src="../watch-offline/icon.png" alt=""><span><b id="appt">Save 1,000 before you board</b>Offline Player for TikTok, Android, on Google Play</span></a>
+  <p class="fine">TikTok's offline screen puts 200 videos at about 2 hours (<a href="https://explore.com/1577969/easy-genius-trick-watch-tiktoks-plane-without-wifi">Explore</a>), so this counts 100 an hour. Flight times assume a straight line at 800 km/h, plus half an hour. Maps: NASA. Not made by TikTok.</p>
+</section>
+<p id="load">Loading the Earth…</p>
+<noscript><p style="color:#fff;padding:2rem">This page draws in 3D and needs JavaScript.</p></noscript>
+<script src="../scroll/three.min.js"></script>
+<script src="../scroll/glsl.js"></script>
+<script src="../scroll/world.js"></script>
+<script src="places.js"></script>
+<script src="flight.js"></script>
+</body>
+</html>
