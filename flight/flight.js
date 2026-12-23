@@ -76,24 +76,24 @@ function draw(t, k, z, look, el, showAll, ends) {
 const spot = v => { const q = v.clone().project(cam), vis = v.clone().sub(cam.position).normalize().dot(v.clone().normalize()) < 0; return [(q.x * .5 + .5), (.5 - q.y * .5), vis]; };
 
 /* ---------- words and controls ---------- */
-const nf = (x, d = 0) => x.toLocaleString('en-US', { maximumFractionDigits: d }), HM = h => { const nb = '\u00a0', m = Math.max(1, Math.round(h * 60)); return m < 60 ? m + nb + 'min' : Math.floor(m / 60) + nb + 'h' + (m % 60 ? nb + m % 60 + nb + 'min' : ''); }, clock = h => { const m = Math.round(h * 60); return Math.floor(m / 60) + ':' + String(m % 60).padStart(2, '0') + ' h'; };
-const say = h => { const r = Math.round(h * 2) / 2, w = Math.floor(r); return h < .9 ? Math.round(h * 60) + ' minutes' : r === 1 ? '1 hour' : (w ? w : '') + (r % 1 ? '½' : '') + ' hours'; };
-const q = new URLSearchParams(location.search), find = c => PLACES.find(p => p.c === (c || '').toUpperCase()); let N = 200, phase = 'ask', run = null, ready = false;
+const nf = (x, d = 0) => x.toLocaleString(L.loc, { maximumFractionDigits: d }), HM = h => { const nb = '\u00a0', m = Math.max(1, Math.round(h * 60)); return m < 60 ? m + nb + L.min : Math.floor(m / 60) + nb + L.h + (m % 60 ? nb + m % 60 + nb + L.min : ''); }, clock = h => { const m = Math.round(h * 60); return Math.floor(m / 60) + ':' + String(m % 60).padStart(2, '0') + ' ' + L.h; };
+const say = h => L.say(Math.round(h * 2) / 2, Math.round(h * 60));
+const q = new URLSearchParams(location.search), find = c => PLACES.find(p => p.c === (c || '').toUpperCase()); for (const p of PLACES) p.n = L.cities[p.c] || p.n; PLACES.sort((a, b) => a.n.localeCompare(b.n)); let N = 200, phase = 'ask', run = null, ready = false;
 for (const id of ['from', 'to']) for (const p of PLACES) { const o = document.createElement('option'); o.value = p.c; o.textContent = `${p.n} (${p.c})`; $(id).append(o); }
-$('from').value = (find(q.get('from')) || find('JFK')).c; $('to').value = (find(q.get('to')) || find('HND')).c;
+$('from').value = (find(q.get('from')) || find(L.from)).c; $('to').value = (find(q.get('to')) || find(L.to)).c;
 const setN = n => { N = n; document.querySelectorAll('#n button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === n)); hint(); };
-function hint() { const A = find($('from').value), Z = find($('to').value); if (A === Z) { $('hint').textContent = 'Pick two different cities.'; $('go').disabled = true; return; } $('go').disabled = false; route(A, Z); $('hint').textContent = `About ${say(F.T)} in the air.` + (N === 200 ? " 200 is the most TikTok's own offline mode saves on most phones." : ''); }
+function hint() { const A = find($('from').value), Z = find($('to').value); if (A === Z) { $('hint').textContent = L.same; $('go').disabled = true; return; } $('go').disabled = false; route(A, Z); $('hint').textContent = L.air(say(F.T)) + (N === 200 ? L.cap : ''); }
 document.querySelectorAll('#n button').forEach(b => b.onclick = () => setN(+b.dataset.n)); $('from').onchange = $('to').onchange = hint;
 $('swap').onclick = () => { const a = $('from').value; $('from').value = $('to').value; $('to').value = a; hint(); };
 setN([50, 100, 200, 500, 1000].includes(+q.get('v')) ? +q.get('v') : 200);
-if (q.get('from') && find(q.get('from')) && find(q.get('to')) && $('from').value !== $('to').value) $('dare').textContent = `${F.A.n} to ${F.Z.n}. Fly it, or pick your own.`;
+if (q.get('from') && find(q.get('from')) && find(q.get('to')) && $('from').value !== $('to').value) $('dare').textContent = L.dare(F.A.n, F.Z.n);
 
-$('f').onsubmit = e => { e.preventDefault(); if (!ready || $('go').disabled) return; const end = N / 100, short = end < F.T; phase = 'fly'; B.className = 'fly'; $('res').hidden = true; $('big').textContent = nf(N) + ' videos'; $('small').textContent = `${F.A.n} to ${F.Z.n}`; const fly = reduce ? 2.5 : cl(5 + F.T * .35, 6, 10); run = { a: performance.now(), end, short, fly, k0: short ? end / F.T : 2, stop: short ? 1.9 : 0, hit: false }; };
+$('f').onsubmit = e => { e.preventDefault(); if (!ready || $('go').disabled) return; const end = N / 100, short = end < F.T; phase = 'fly'; B.className = 'fly'; $('res').hidden = true; $('big').textContent = L.videos(nf(N)); $('small').textContent = L.r(F.A.n, F.Z.n); const fly = reduce ? 2.5 : cl(5 + F.T * .35, 6, 10); run = { a: performance.now(), end, short, fly, k0: short ? end / F.T : 2, stop: short ? 1.9 : 0, hit: false }; };
 $('again').onclick = () => { phase = 'ask'; B.className = ''; $('res').hidden = true; $('pill').hidden = $('pin').hidden = true; };
 function finish() {
-  phase = 'done'; B.className = 'done'; const { end, short } = run, left = F.T - end; $('ht').textContent = HM(Math.min(end, F.T)); $('you').textContent = `${nf(N)} saved TikToks last`;
-  $('line').textContent = short ? `and you're in the air for ${HM(F.T)}. ${HM(left)} to go with nothing to watch.` : `which is the whole flight to ${F.Z.n}, with ${HM(-left)} of videos left over.`; if (!short) $('ht').textContent = HM(end);
-  const need = Math.ceil(F.T * 10) * 10; $('line2').textContent = short ? `To cover all of it you'd need about ${nf(need)}.` : ''; $('appt').textContent = 'Save 1,000 before you board'; $('res').hidden = false; $('share').focus({ preventScroll: true }); run.t1 = performance.now(); $('pill').hidden = true;
+  phase = 'done'; B.className = 'done'; const { end, short } = run, left = F.T - end; $('ht').textContent = HM(Math.min(end, F.T)); $('you').textContent = L.last(nf(N));
+  $('line').textContent = short ? L.short(HM(F.T), HM(left)) : L.long(F.Z.n, HM(-left)); if (!short) $('ht').textContent = HM(end);
+  const need = Math.ceil(F.T * 10) * 10; $('line2').textContent = short ? L.need(nf(need)) : ''; $('res').hidden = false; $('share').focus({ preventScroll: true }); run.t1 = performance.now(); $('pill').hidden = true;
 }
 function place(el, v, dy = 0) { const s = spot(v); el.hidden = !s[2]; el.style.transform = `translate(${cl(s[0], .16, .84) * innerWidth}px,${s[1] * innerHeight + dy}px) translate(-50%,-100%)`; }
 
@@ -110,8 +110,8 @@ function tick(now) {
   let u = (now - run.a) / 1000 - .5; const f1 = run.short ? Math.max(1.6, run.fly * run.k0) : run.fly, f2 = run.short ? Math.max(1.8, run.fly - f1) : 0; let k;
   if (!run.short) k = sm(cl(u / f1)) * .5 + cl(u / f1) * .5; else if (u < f1) k = run.k0 * (.4 * sm(cl(u / f1)) + .6 * cl(u / f1)); else if (u < f1 + run.stop) k = run.k0 + .004 * (u - f1); else { const v = cl((u - f1 - run.stop) / f2); k = mix(run.k0 + .004 * run.stop, 1, .6 * v + .4 * sm(v)); }
   k = cl(k, .002, 1); const hgt = Math.pow(Math.sin(PI * cl(k, .0, 1)), .62), z = cl(hgt * (F.w > .25 ? .86 : .5)), hold = run.short && u > f1 && u < f1 + run.stop; draw(t, k, z, cl(k - .10 * z, .003, .997), mix(-5, 34, sm(cl(hgt * 1.15))), false, run.end);
-  $('pill').hidden = false; $('pill').className = hold ? 'out' : ''; $('pill').textContent = hold ? 'no videos left' : clock(k * F.T); place($('pill'), plane.position.clone(), -Math.max(34, innerHeight * .036));
-  if (hold && !run.hit) { run.hit = true; $('big').textContent = say(run.end); $('small').textContent = `${HM(F.T - run.end)} to go`; if (navigator.vibrate) try { navigator.vibrate(60); } catch (e) { } }
+  $('pill').hidden = false; $('pill').className = hold ? 'out' : ''; $('pill').textContent = hold ? L.out : clock(k * F.T); place($('pill'), plane.position.clone(), -Math.max(34, innerHeight * .036));
+  if (hold && !run.hit) { run.hit = true; $('big').textContent = say(run.end); $('small').textContent = L.togo(HM(F.T - run.end)); if (navigator.vibrate) try { navigator.vibrate(60); } catch (e) { } }
   if (run.hit) place($('pin'), at(run.k0).multiplyScalar(1 + P.lift), hold ? 9999 : -10); else $('pin').hidden = true;
   if (u > f1 + run.stop + f2 + .7) finish();
 }
@@ -121,15 +121,15 @@ async function card() {
   const ow = W, oh = H; size(1080, 1920); draw((performance.now() - t0) / 1000, 1, 1, .5, 30, false, run.end); const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; const x = c.getContext('2d'); x.drawImage(gl.domElement, 0, 0); const s = spot(at(cl(run.k0)).multiplyScalar(1 + P.lift)); size(ow, oh);
   let g = x.createLinearGradient(0, 0, 0, 720); g.addColorStop(0, 'rgba(6,6,22,.6)'); g.addColorStop(1, 'rgba(6,6,22,0)'); x.fillStyle = g; x.fillRect(0, 0, 1080, 720);
   const T = (s, y, z, col, wt = 900, max = 960) => { x.font = `${wt} ${z}px IT`; const w = x.measureText(s).width; if (w > max) x.font = `${wt} ${z * max / w}px IT`; x.textAlign = 'center'; x.fillStyle = col; x.shadowColor = 'rgba(6,6,20,.6)'; x.shadowBlur = 30; x.fillText(s, 540, y); x.shadowBlur = 0; };
-  T(`${F.A.n} to ${F.Z.n}`, 170, 72, '#fff'); T(run.short ? `my ${nf(N)} saved tiktoks` : `${nf(N)} saved tiktoks`, 280, 72, '#FFC53D'); T(run.short ? `ran out after ${say(run.end)}` : 'cover the whole flight', 366, 72, '#FFC53D');
-  if (run.short) { x.fillStyle = '#fff'; x.beginPath(); x.arc(s[0] * 1080, s[1] * 1920, 15, 0, 7); x.fill(); x.fillStyle = '#ff4b4b'; x.beginPath(); x.arc(s[0] * 1080, s[1] * 1920, 9, 0, 7); x.fill(); x.font = '900 44px IT'; const w = x.measureText('here').width + 44; x.beginPath(); x.roundRect(s[0] * 1080 + 28, s[1] * 1920 - 36, w, 72, 36); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'left'; x.fillText('here', s[0] * 1080 + 50, s[1] * 1920 + 15); }
-  T('how far do yours get you?', 1800, 56, '#fff'); T('sevask.github.io/flight', 1866, 44, '#FFC53D', 700); return new Promise(r => c.toBlob(r, 'image/jpeg', .92));
+  T(L.r(F.A.n, F.Z.n), 170, 72, '#fff'); T((run.short ? L.c1 : L.c1b)(nf(N)), 280, 72, '#FFC53D'); T(run.short ? L.c2(say(run.end)) : L.c2b, 366, 72, '#FFC53D');
+  if (run.short) { x.fillStyle = '#fff'; x.beginPath(); x.arc(s[0] * 1080, s[1] * 1920, 15, 0, 7); x.fill(); x.fillStyle = '#ff4b4b'; x.beginPath(); x.arc(s[0] * 1080, s[1] * 1920, 9, 0, 7); x.fill(); x.font = '900 44px IT'; const w = x.measureText(L.here).width + 44; x.beginPath(); x.roundRect(s[0] * 1080 + 28, s[1] * 1920 - 36, w, 72, 36); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'left'; x.fillText(L.here, s[0] * 1080 + 50, s[1] * 1920 + 15); }
+  T(L.ask, 1800, 56, '#fff'); T('sevask.github.io/flight' + (L.dir && '/' + L.dir.slice(0, 2)), 1866, 44, '#FFC53D', 700); return new Promise(r => c.toBlob(r, 'image/jpeg', .92));
 }
 $('share').onclick = async () => {
-  const b = $('share'), was = 'Share my flight'; b.disabled = true; b.textContent = 'Drawing…'; await new Promise(r => setTimeout(r, 30)); const url = `https://sevask.github.io/flight/?from=${F.A.c}&to=${F.Z.c}&v=${N}`, text = run.short ? `${F.A.n} to ${F.Z.n} and my ${nf(N)} saved TikToks ran out after ${say(run.end)}. How far do yours get you?` : `${nf(N)} saved TikToks cover ${F.A.n} to ${F.Z.n}. How far do yours get you?`; let done = was;
+  const b = $('share'), was = L.share; b.disabled = true; b.textContent = L.drawing; await new Promise(r => setTimeout(r, 30)); const url = `https://sevask.github.io/flight/${L.dir}?from=${F.A.c}&to=${F.Z.c}&v=${N}`, text = run.short ? L.msg(F.A.n, F.Z.n, nf(N), say(run.end)) : L.msgb(F.A.n, F.Z.n, nf(N)); let done = was;
   try { const f = new File([await card()], 'my-flight.jpg', { type: 'image/jpeg' });
     if (matchMedia('(pointer: coarse)').matches && navigator.canShare && navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f], text: text + ' ' + url }); } catch (e) { if (e.name !== 'AbortError') throw e; } }
-    else { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); try { await navigator.clipboard.writeText(text + ' ' + url); done = 'Picture saved, link copied'; } catch (e) { done = 'Picture saved'; } } } catch (e) { done = "Couldn't make the picture"; }
+    else { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); try { await navigator.clipboard.writeText(text + ' ' + url); done = L.copied; } catch (e) { done = L.saved; } } } catch (e) { done = L.noPic; }
   b.disabled = false; b.textContent = done; if (done !== was) setTimeout(() => { b.textContent = was; }, 2600);
 };
 
@@ -139,5 +139,5 @@ const tex = src => new Promise((ok, no) => new THREE.TextureLoader().load(src, t
   try {
     if (!gl.capabilities.isWebGL2) throw 0; await Promise.all(['900 40px IT', '700 40px IT'].map(f => document.fonts.load(f))); [U.day.value, U.nig.value] = await Promise.all(['day.jpg', 'night.jpg'].map(tex)); U.N3.value = noise3(); fitSize(); draw(0, .004, 1, .5, 30, true, 99); ready = true; $('load').remove(); requestAnimationFrame(tick);
     const n = navigator, save = n.connection && (n.connection.saveData || /2g|3g/.test(n.connection.effectiveType || '')); if (!save && gl.capabilities.maxTextureSize >= 8192 && (n.deviceMemory || 4) >= 4) setTimeout(async () => { try { const [a, b] = await Promise.all(['day8.jpg', 'night8.jpg'].map(tex)); const put = () => { if (phase === 'fly') return setTimeout(put, 1500); const o = [U.day.value, U.nig.value]; U.day.value = a; U.nig.value = b; U.tw.value = 8192; setTimeout(() => o.forEach(x => x.dispose()), 500); }; put(); } catch (e) { } }, 1200);
-  } catch (e) { console.error(e); $('load').textContent = "This page needs 3D graphics, and this browser doesn't have them turned on."; }
+  } catch (e) { console.error(e); $('load').textContent = L.no3d; }
 })();

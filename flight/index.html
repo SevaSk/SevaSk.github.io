@@ -2,10 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>/* phones set to these languages get their own page; ?l=en stays here */(function(){var l=(navigator.language||"").slice(0,2);if(/^(pt|id|es|fr)$/.test(l)&&!/[?&]l=en/.test(location.search))location.replace(l+"/"+location.search)})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>How far do your saved TikToks get you? Try your flight</title>
 <meta name="description" content="Pick a flight and watch a plane fly it over a real map of the Earth. See where 50, 200 or 1,000 saved TikToks run out, and how many hours are left.">
 <link rel="canonical" href="https://sevask.github.io/flight/">
+<link rel="alternate" hreflang="en" href="https://sevask.github.io/flight/">
+<link rel="alternate" hreflang="pt" href="https://sevask.github.io/flight/pt/">
+<link rel="alternate" hreflang="id" href="https://sevask.github.io/flight/id/">
+<link rel="alternate" hreflang="es" href="https://sevask.github.io/flight/es/">
+<link rel="alternate" hreflang="fr" href="https://sevask.github.io/flight/fr/">
+<link rel="alternate" hreflang="x-default" href="https://sevask.github.io/flight/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="How far do your saved TikToks get you?">
 <meta property="og:description" content="Pick your flight and see where your videos run out. 200 of them don't get you out of Ontario.">
@@ -18,7 +25,8 @@
 html,body{background:#060614}
 #veil{background:linear-gradient(rgba(6,6,22,.62),rgba(6,6,22,.05) 45%,rgba(6,6,22,.6))}
 main{justify-content:space-between}
-main h1{margin-top:3vh;font-size:clamp(25px,8.1vw,54px)}
+main h1{max-width:none;margin-top:3vh;font-size:clamp(25px,8.1vw,54px)}
+html:not([lang=en]) main h1{font-size:clamp(20px,7.2vw,48px)}
 .sub{margin:8px 0 auto}
 .legs{display:grid;grid-template-columns:1fr 44px 1fr;gap:6px;align-items:end;text-align:left}
 .legs label{display:block;font-size:14px;color:#cfcbe0}
@@ -78,6 +86,7 @@ h2{font-size:clamp(52px,16vw,104px)}
 <script src="../scroll/three.min.js"></script>
 <script src="../scroll/glsl.js"></script>
 <script src="../scroll/world.js"></script>
+<script src="lang.js"></script>
 <script src="places.js"></script>
 <script src="flight.js"></script>
 </body>
