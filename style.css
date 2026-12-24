@@ -110,6 +110,7 @@ a.badge:hover { filter: brightness(1.08); }
 .shots { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
 .shots img {
   width: 220px;
+  height: auto;
   flex: none;
   border-radius: 18px;
   border: 1px solid var(--border);
@@ -129,6 +130,11 @@ article.policy { max-width: 720px; padding: 48px 0; }
 article.policy h1 { font-size: 34px; letter-spacing: -0.02em; line-height: 1.2; }
 article.policy h2 { font-size: 21px; margin-top: 36px; }
 article.policy li { margin: 6px 0; }
+
+.tablewrap { overflow-x: auto; margin: 16px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: start; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
 
 footer.site { border-top: 1px solid var(--border); padding: 28px 0 40px; margin-top: 40px; color: var(--muted); font-size: 14px; }
 footer.site .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }

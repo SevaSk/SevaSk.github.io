@@ -1,60 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sevask.github.io/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/offline-reader/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/offline-reader-4chan/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/watch-offline/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/offline-reader/privacy-policy.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sevask.github.io/offline-reader-4chan/privacy-policy.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/watch-offline/privacy-policy.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/read-reddit-offline-android/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/reddit-on-a-plane/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/read-4chan-offline-android/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://sevask.github.io/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/offline-reader/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/offline-reader-4chan/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/watch-offline/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/offline-reader/privacy-policy.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/offline-reader-4chan/privacy-policy.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/watch-offline/privacy-policy.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/read-reddit-offline-android/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/reddit-on-a-plane/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/read-4chan-offline-android/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://sevask.github.io/guides/apps-that-work-without-wifi-android/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/download-subreddit-offline-android/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/save-4chan-thread-android/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/download-subreddit-offline-android/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/save-4chan-thread-android/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://sevask.github.io/flight/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://sevask.github.io/flight/pt/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://sevask.github.io/flight/id/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://sevask.github.io/flight/es/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://sevask.github.io/flight/fr/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/scroll/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/scroll/pt/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/scroll/id/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/scroll/es/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/id/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/id/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/es/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/es/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/pt/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/pt/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/fr/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/fr/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/bn/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/bn/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/id/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/es/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/pt/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/fr/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/bn/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/ur/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/ar/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/tr/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/vi/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/fil/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/ne/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/id/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/es/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/bn/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/ur/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://sevask.github.io/guides/how-long-tiktok-offline-videos-last/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://sevask.github.io/scroll/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/scroll/pt/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/scroll/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/scroll/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/pt/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/pt/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/fr/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/fr/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-more-than-200/bn/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-not-showing/bn/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/pt/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/fr/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/bn/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/ur/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/ar/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/tr/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/vi/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/fil/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/watch-tiktok-offline/ne/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/bn/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-lite-offline-videos/ur/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/how-long-tiktok-offline-videos-last/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://sevask.github.io/guides/4chan-app-android/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://sevask.github.io/guides/apps-that-work-without-wifi-android/es/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://sevask.github.io/guides/apps-that-work-without-wifi-android/pt/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://sevask.github.io/guides/apps-that-work-without-wifi-android/id/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-disappeared/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-disappeared/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-offline-videos-disappeared/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/turn-off-tiktok-offline-videos/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/turn-off-tiktok-offline-videos/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/turn-off-tiktok-offline-videos/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-480-offline-videos/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-480-offline-videos/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/tiktok-480-offline-videos/ar/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/how-much-data-does-tiktok-use/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/how-much-data-does-tiktok-use/id/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/how-much-data-does-tiktok-use/ar/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/download-tiktok-for-a-flight/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/download-tiktok-for-a-flight/es/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sevask.github.io/guides/download-tiktok-for-a-flight/fr/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
