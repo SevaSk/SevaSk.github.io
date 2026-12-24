@@ -4,6 +4,10 @@ https://sevask.github.io/offline-reader-4chan/
 https://sevask.github.io/watch-offline/
 https://sevask.github.io/guides/
 https://sevask.github.io/guides/read-reddit-offline-android/
+https://sevask.github.io/guides/read-reddit-offline-android/de/
+https://sevask.github.io/guides/read-reddit-offline-android/fr/
+https://sevask.github.io/guides/read-reddit-offline-android/es/
+https://sevask.github.io/guides/read-reddit-offline-android/it/
 https://sevask.github.io/guides/reddit-on-a-plane/
 https://sevask.github.io/guides/watch-tiktok-offline/
 https://sevask.github.io/guides/read-4chan-offline-android/
