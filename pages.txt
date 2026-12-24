@@ -71,3 +71,6 @@ https://sevask.github.io/guides/how-much-data-does-tiktok-use/ar/
 https://sevask.github.io/guides/download-tiktok-for-a-flight/
 https://sevask.github.io/guides/download-tiktok-for-a-flight/es/
 https://sevask.github.io/guides/download-tiktok-for-a-flight/fr/
+https://sevask.github.io/guides/save-reddit-thread-offline/
+https://sevask.github.io/guides/how-much-data-does-reddit-use/
+https://sevask.github.io/guides/social-media-apps-that-work-offline/
